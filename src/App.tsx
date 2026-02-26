@@ -37,7 +37,7 @@ export default function App() {
         <section className="container mx-auto px-4 py-20 lg:py-32 flex flex-col items-center text-center">
           <Badge variant="secondary" className="mb-6 bg-primary/10 text-primary hover:bg-primary/20 px-4 py-1.5 rounded-full border-primary/20 transition-colors cursor-default">
             <Sparkles className="w-3.5 h-3.5 mr-2" />
-            Pure JavaScript implementation
+            AI in KB, not GB.
           </Badge>
 
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter mb-8 max-w-5xl leading-[1.1] text-transparent bg-clip-text bg-gradient-to-br from-zinc-100 via-zinc-300 to-zinc-600">
@@ -81,7 +81,7 @@ export default function App() {
                   <Network className="w-6 h-6 text-primary" />
                 </div>
                 <CardTitle>Feed-Forward Network</CardTitle>
-                <CardDescription>One hidden layer architecture utilizing sigmoid activation functions and backpropagation with momentum.</CardDescription>
+                <CardDescription>One hidden layer architecture utilizing ReLU activations and Softmax output, optimized with Cross-Entropy loss.</CardDescription>
               </CardHeader>
             </Card>
 
@@ -101,7 +101,7 @@ export default function App() {
                   <Code2 className="w-6 h-6 text-indigo-400" />
                 </div>
                 <CardTitle>Custom NLP Pipeline</CardTitle>
-                <CardDescription>Built-in tokenization, multi-hot vector encoding, and probability threshold decoding without external APIs.</CardDescription>
+                <CardDescription>Auto-Regressive generation with built-in tokenization and next-word probability distribution decoding.</CardDescription>
               </CardHeader>
             </Card>
           </div>
@@ -133,9 +133,9 @@ export default function App() {
                   <Zap className="w-8 h-8 text-yellow-500" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold mb-2">Asynchronous Training Loop</h3>
+                  <h3 className="text-xl font-bold mb-2">Web Worker Training</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Training neural networks is computationally intensive. Our custom event loop batches operations and utilizes <code className="text-zinc-300 bg-white/5 px-1.5 py-0.5 rounded text-sm">setTimeout</code> orchestration to prevent blocking the main UI thread, keeping the interface snappy while crunching matrices.
+                    Training neural networks is computationally intensive. Heavy matrix multiplication and backpropagation are fully offloaded to a background <code className="text-zinc-300 bg-white/5 px-1.5 py-0.5 rounded text-sm">Worker</code> thread, guaranteeing the UI never drops frames.
                   </p>
                 </div>
               </div>
@@ -170,7 +170,7 @@ export default function App() {
               <div className="p-5 rounded-xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/60 transition-colors flex justify-between items-center group">
                 <div>
                   <h4 className="font-semibold text-lg mb-1">Hardware Acceleration</h4>
-                  <p className="text-sm text-muted-foreground">Migrating matrix multiplications to WebGL/WebGPU and Web Workers for massive performance gains.</p>
+                  <p className="text-sm text-muted-foreground">Migrating matrix multiplications to WebGL/WebGPU for massive performance gains.</p>
                 </div>
                 <Badge variant="outline" className="opacity-50 group-hover:opacity-100 transition-opacity">Research</Badge>
               </div>
@@ -190,7 +190,7 @@ export default function App() {
           </p>
           <div className="flex items-center gap-4">
             <a href="https://github.com/aadeshisdoingsomething/dnejs-app" className="text-muted-foreground hover:text-foreground transition-colors" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Documentation</a>
+            <a href="https://github.com/aadeshisdoingsomething/dnejs-app" className="text-muted-foreground hover:text-foreground transition-colors">Documentation</a>
           </div>
         </div>
       </footer>
